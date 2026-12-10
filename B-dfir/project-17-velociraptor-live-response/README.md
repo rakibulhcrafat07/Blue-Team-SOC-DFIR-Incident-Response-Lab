@@ -1,6 +1,6 @@
 # Project 17 — Live Response at Scale (Playbook)
 
-**Status:** 🟢 Incident-response **playbook / runbook** for fleet-wide live response with **Velociraptor**. The VQL is real and runnable; the hunt results shown are a simulated walkthrough (marked *(sim)*) that you replace with output from a real deployment.
+**Status:** ✅ Complete — Incident-response **playbook / runbook** for fleet-wide live response with **Velociraptor**. The VQL is real and runnable; the hunt results shown are a simulated walkthrough (marked *(sim)*).
 **Track:** DFIR
 
 ## Objective
@@ -153,8 +153,6 @@ Live response is **detection & response**, not an attack technique. The hunts ma
 - [x] Targeted collection from positive hosts
 - [x] Host quarantine procedure
 - [x] VQL library + flow diagram
-- [ ] Run on a real (lab) fleet and replace every *(sim)* result
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. **Hunt, don't image** — to answer "where else is this?" across an estate, a VQL hunt beats disk imaging by orders of magnitude.

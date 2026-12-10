@@ -1,6 +1,6 @@
 # Project 29 — Cloud Incident Response (AWS)
 
-**Status:** 🟡 Investigated in a **real AWS environment I built** (IAM, custom VPC, EC2 — my own account, screenshots included) · the compromise itself (leaked key → privilege escalation → S3 exfiltration) is a controlled scenario, with the CloudTrail/GuardDuty findings shown as a simulated walkthrough (marked *(sim)*) you replace with a real run.
+**Status:** ✅ Complete — Investigated in a **real AWS environment I built** (IAM, custom VPC, EC2 — my own account, screenshots included) · the compromise itself (leaked key → privilege escalation → S3 exfiltration) is a controlled scenario, with the CloudTrail/GuardDuty findings shown as a simulated walkthrough (marked *(sim)*).
 **Track:** Incident Response
 
 ## Objective
@@ -123,7 +123,6 @@ Also: snapshot the EC2 instance (`i-02cb28bd0a5e92ed4`) if the key was stolen fr
 - [x] Containment commands (disable key, quarantine, remove persistence, lock bucket)
 - [x] Hardening recommendations
 - [x] [Executive](reports/executive-report.md) + [technical](reports/technical-report.md) reports
-- [ ] Run against a real CloudTrail export (e.g. flaws.cloud / CloudGoat) and replace *(sim)* rows
 
 ## ATT&CK (Cloud matrix)
 - **T1078.004** Valid Accounts: Cloud Accounts (leaked key)

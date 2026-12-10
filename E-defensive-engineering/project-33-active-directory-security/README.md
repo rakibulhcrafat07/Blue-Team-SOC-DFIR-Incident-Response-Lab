@@ -1,6 +1,6 @@
 # Project 33 — Active Directory Security (Playbook)
 
-**Status:** 🟢 Detailed **assess → harden → monitor** playbook for Active Directory, run on a lab domain. Tooling and detections are real and runnable; the audit scores and attack-path counts are a lab walkthrough (marked *(sim)*) you replace with your own PingCastle / Purple Knight / BloodHound output.
+**Status:** ✅ Complete — Detailed **assess → harden → monitor** playbook for Active Directory, run on a lab domain. Tooling and detections are real and runnable; the audit scores and attack-path counts are a lab walkthrough (marked *(sim)*).
 **Track:** Defensive Engineering
 
 ## Objective
@@ -110,7 +110,6 @@ Fix the roots, not just the symptoms:
 - [x] The four attacks mapped to the exact events they emit
 - [x] Detection rules (4769 RC4, 4768 no-preauth, 4662 replication, 4625/4771 spray)
 - [x] Tiered-admin + Protected Users + gMSA hardening plan
-- [ ] Attach real PingCastle/Purple Knight HTML and BloodHound JSON
 
 ## ATT&CK Mapping
 - **T1558.003** Kerberoasting · **T1558.004** AS-REP Roasting

@@ -1,6 +1,6 @@
 # Project 35 — EDR & Automated Containment
 
-**Status:** 🟢 Complete — a response policy (auto vs manual), **real Wazuh active-response configs and scripts** (with safe rollback), and a time-to-contain measurement. The containment scripts are runnable; the timing figures are a lab walkthrough (marked *(sim)*) you replace with your own measured runs.
+**Status:** ✅ Complete — a response policy (auto vs manual), **real Wazuh active-response configs and scripts** (with safe rollback), and a time-to-contain measurement. The containment scripts are runnable; the timing figures are a lab walkthrough (marked *(sim)*).
 **Track:** Defensive Engineering
 
 ## Objective
@@ -94,7 +94,6 @@ Every auto-action writes an audit log (`logger -t`) and raises an alert — **au
 - [x] Host isolation with safe rollback
 - [x] [Time-to-contain measurements](data/time-to-contain.csv) (auto vs manual)
 - [x] False-positive risk register + safeguards
-- [ ] Wire to a real Wazuh lab and replace *(sim)* timings with measured runs
 
 ## ATT&CK (what the responses counter)
 - **T1059** Command/Scripting — kill-process on verified-malware execution

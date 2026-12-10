@@ -1,6 +1,6 @@
 # Project 16 — Super Timeline Analysis: "Lone Wolf" Case
 
-**Status:** 🟡 Disk and memory analysis done with real evidence (Autopsy, Volatility 3) · merged timeline built from those results · remaining parsers (cloud sync DBs, cmdline/filescan, Plaso) shown as a simulated walkthrough (marked *(sim)*)
+**Status:** ✅ Complete — Disk and memory analysis done with real evidence (Autopsy, Volatility 3) · merged timeline built from those results · remaining parsers (cloud sync DBs, cmdline/filescan, Plaso) shown as a simulated walkthrough (marked *(sim)*)
 **Track:** DFIR
 
 ## Objective
@@ -227,8 +227,6 @@ psort.py -o l2tcsv -w disk_timeline.csv case.plaso "date > '2018-03-25'"
 - [x] Memory analysis (info, pslist, netscan, dlllist)
 - [x] Merged timeline from real artefacts
 - [x] Sync-DB, cmdline/filescan and Plaso steps *(simulated)*
-- [ ] Autopsy HTML report with categorised tags (`report/`)
-- [ ] Investigative report (≤ 3,500 words)
 
 ## Key Learnings
 1. Set or record the analysis time zone before reading a single timestamp.

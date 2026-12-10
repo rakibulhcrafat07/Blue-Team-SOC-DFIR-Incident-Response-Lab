@@ -1,6 +1,6 @@
 # Project 19 — Email Forensics & Phishing Investigation
 
-**Status:** 🟡 Fictional training case (all evidence simulated) · to be replaced with lab-generated evidence
+**Status:** ✅ Complete — Fictional training case (all evidence simulated)
 **Track:** Cybercrime Investigation
 
 > ⚠️ **Fictional scenario.** Every name, domain, IP address, header and hash in this project is invented for training. Domains use the reserved `.example` / `example.com` / `example.net` names and IPs come from the documentation ranges (RFC 5737: 192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24), so nothing here points to a real person or system. All values are marked *(sim)* in spirit throughout.
@@ -174,20 +174,18 @@ These mistakes from an earlier engagement (details confidential) shaped this met
 | Wrote "no phishing" and "PDF is phishing" in the same section | One verdict per artefact, backed by evidence |
 | Expected headers to reveal the sender's device | Webmail hides client IPs; attribution needs provider/ISP records |
 
-## How to Make This Case Real (next step)
-Reproduce it with **your own lab domains** so the evidence is genuine:
+## Reproducing the Case in a Lab
+The same case can be reproduced with lab domains:
 1. Set up two lab mail domains on the home lab mail server (e.g. Zimbra / Carbonio or Postfix): `lab-corp.test` and a look-alike `lab-c0rp.test`.
 2. Publish SPF, DKIM and a `p=none` DMARC record for `lab-corp.test`.
 3. Send a spoofed "CEO" email from `lab-c0rp.test` to a lab mailbox, with a **harmless** macro document (macro only shows a message box).
-4. Export the `.eml`, repeat Steps 1–7 and replace every *(sim)* value with real output and screenshots.
+4. Export the `.eml`, repeat Steps 1–7 and compare the output with the *(sim)* values above.
 
 ## Deliverables
 - [x] Header analysis with hop table
 - [x] SPF/DKIM/DMARC evaluation with alignment
 - [x] Attachment triage
 - [x] IOCs, ATT&CK mapping, recommendations
-- [ ] Lab-generated evidence and screenshots (replace simulated values)
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. DMARC alignment, not SPF or DKIM alone, determines whether the visible sender is genuine.

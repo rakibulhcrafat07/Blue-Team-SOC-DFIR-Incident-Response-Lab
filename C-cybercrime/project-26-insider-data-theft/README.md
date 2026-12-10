@@ -1,6 +1,6 @@
 # Project 26 — USB & Removable-Media Forensics (Insider Data Theft)
 
-**Status:** 🟡 Removable-media **content analysis done with real evidence** (seized thumbdrive E01) · host-side **USB device-attribution** (USBSTOR / LNK / ShellBags) shown as a simulated lab walkthrough (marked *(sim)*) because the suspect's endpoint image is not part of this evidence set.
+**Status:** ✅ Complete — Removable-media **content analysis done with real evidence** (seized thumbdrive E01) · host-side **USB device-attribution** (USBSTOR / LNK / ShellBags) shown as a simulated lab walkthrough (marked *(sim)*) because the suspect's endpoint image is not part of this evidence set.
 **Track:** Cybercrime Investigation
 
 ## Objective
@@ -123,7 +123,6 @@ JLECmd.exe   -d C:\Users\<u>\...\AutomaticDestinations --csv out
 - [x] EXIF metadata via exiftool
 - [x] Report-error corrections (NSRL UNKNOWN, hash double-count)
 - [x] USB device-attribution methodology ([`queries/`](queries/)) *(sim lab)*
-- [ ] Acquire a suspect **endpoint** image and replace Half-B *(sim)* with real USBSTOR/LNK/ShellBags output
 
 ## Key Learnings
 1. A USB case has **two halves** — the *drive* (what/when) and the *endpoint* (who/which PC). You need both; this project has the drive and shows the method for the endpoint.

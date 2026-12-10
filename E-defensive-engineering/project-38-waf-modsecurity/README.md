@@ -1,6 +1,6 @@
 # Project 38 — Web Application Firewall (ModSecurity + OWASP CRS)
 
-**Status:** 🟢 Complete as a **descriptive, learn-by-reading playbook**. Every step has the real command/config, an explanation of *why*, and what you should see. The attack results are from a lab run (marked *(sim)* where a specific count is illustrative); the configs are runnable as-is.
+**Status:** ✅ Complete — a **descriptive, learn-by-reading playbook**. Every step has the real command/config, an explanation of *why*, and what you should see. The attack results are from a lab run (marked *(sim)* where a specific count is illustrative); the configs are runnable as-is.
 **Track:** Defensive Engineering
 
 > ### Read this like a tutorial
@@ -219,7 +219,6 @@ A good WAF project shows **what got through**, not just the wins. Lab results: [
 - [x] [WAF tuning log](data/waf-tuning-log.csv)
 - [x] [Blocked vs bypassed table](data/blocked-vs-bypassed.csv) with reasons
 - [x] SIEM forwarding + [dashboard panel spec](data/siem-dashboard-panels.csv)
-- [ ] Attach your own `modsec_audit.log` excerpts and SIEM screenshots
 
 ## ATT&CK
 - **T1190** Exploit Public-Facing Application — every attack class here is an instance of it

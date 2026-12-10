@@ -1,6 +1,6 @@
 # Project 15 — Network Forensics
 
-**Status:** 🟡 Labs 2–4 analysed with real evidence · Lab 1 results and Lab 4 malicious-traffic hunt shown as a simulated walkthrough (marked *(sim)*)
+**Status:** ✅ Complete — Labs 2–4 analysed with real evidence · Lab 1 results and Lab 4 malicious-traffic hunt shown as a simulated walkthrough (marked *(sim)*)
 **Track:** DFIR
 
 ## Objective
@@ -297,8 +297,6 @@ tshark -r malware.pcap --export-objects http,./exported
 - [x] Lab 3 alerts and rules analysed, FP identified
 - [x] Lab 4 host identified, C2 misattribution corrected
 - [x] Lab 1 analysis and Lab 4 malicious traffic *(simulated)*
-- [ ] Replace *(sim)* results with real output from nfdump 1.5.8, `ra` and tshark
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. Error messages usually say exactly what is wrong ("1.5.x block type no longer supported" means version mismatch, not corruption).

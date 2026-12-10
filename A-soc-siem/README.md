@@ -1,13 +1,7 @@
-# Track A — SOC & SIEM Operations
+# Track A — SOC & SIEM
 
-| # | Project | Objective |
-|---|---|---|
-| 02 | [Wazuh SIEM Deployment](./project-02-wazuh-deployment/) | Deploy a working SIEM and onboard every lab host. |
-| 03 | [Telemetry Engineering](./project-03-telemetry-engineering/) | Raise log quality so detections are possible, and measure coverage gaps. |
-| 04 | [Elastic Stack SOC](./project-04-elastic-soc/) | Build a second SIEM and compare it with Wazuh. |
-| 05 | [Detection Engineering with Sigma](./project-05-detection-engineering-sigma/) | Write, test and version detections as code for at least 15 ATT&CK techniques. |
-| 06 | [Alert Triage & Case Management](./project-06-alert-triage-thehive/) | Run a realistic Tier-1/Tier-2 triage workflow. |
-| 07 | [SOAR Automation](./project-07-soar-shuffle/) | Automate repetitive enrichment and case creation. |
-| 08 | [Threat Intelligence Platform](./project-08-threat-intel-misp/) | Turn threat intel feeds into detections and enrichment. |
-| 09 | [Hypothesis-Driven Threat Hunting](./project-09-threat-hunting/) | Find attacker activity that no alert fired on. |
-| 10 | [Purple Team Validation](./project-10-purple-team/) | Measure detection coverage objectively and close gaps. |
+| # | Project | Objective | Status |
+|---|---|---|---|
+| 02 | [Wazuh SIEM Deployment](./project-02-wazuh-deployment/) | Deploy Wazuh 4.14.9, onboard a Linux endpoint, validate FIM, SCA and vulnerability detection, simulate T1110 / T1136 and tune detection with a custom rule. | ✅ |
+
+Related SOC work in other tracks: Splunk SOC ([36](../E-defensive-engineering/project-36-splunk-soc/)), EDR & automated containment ([35](../E-defensive-engineering/project-35-edr-automated-containment/)), deception ([37](../E-defensive-engineering/project-37-deception-honeypots/)).

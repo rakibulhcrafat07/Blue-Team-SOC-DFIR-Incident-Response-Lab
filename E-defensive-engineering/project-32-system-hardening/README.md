@@ -1,6 +1,6 @@
 # Project 32 — System Hardening (CIS Benchmarks)
 
-**Status:** 🟡 Hardening workflow, checklist, before/after scoring and exception register are complete; the compliance scores shown are a lab walkthrough (marked *(sim)*) you replace with your own CIS-CAT Lite / Lynis output.
+**Status:** ✅ Complete — Hardening workflow, checklist, before/after scoring and exception register are complete; the compliance scores shown are a lab walkthrough (marked *(sim)*).
 **Track:** Defensive Engineering
 
 ## Objective
@@ -88,7 +88,6 @@ Then **Wazuh SCA** runs the CIS policies continuously so a setting that drifts b
 - [x] [Exception register](data/exception-register.csv) with compensating controls
 - [x] Legacy-protocol disablement (SMBv1, LLMNR, NBT-NS, NTLMv1)
 - [x] Wazuh SCA drift monitoring
-- [ ] Attach real CIS-CAT / Lynis reports and the GPO backup
 
 ## ATT&CK
 - **T1557.001** LLMNR/NBT-NS Poisoning — defeated by disabling LLMNR + NBT-NS

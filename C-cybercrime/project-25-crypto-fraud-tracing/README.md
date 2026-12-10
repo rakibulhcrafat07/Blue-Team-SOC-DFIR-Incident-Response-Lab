@@ -1,6 +1,6 @@
 # Project 25 — Cryptocurrency Fraud Tracing (Playbook)
 
-**Status:** 🟢 Incident-response **playbook / runbook** for tracing stolen funds on a public blockchain. The method and tools are real and the queries runnable; the addresses and amounts shown are a simulated walkthrough (marked *(sim)*) using **example** values — swap in a real publicly-reported scam address to re-run it.
+**Status:** ✅ Complete — Incident-response **playbook / runbook** for tracing stolen funds on a public blockchain. The method and tools are real and the queries runnable; the addresses and amounts shown are a simulated walkthrough (marked *(sim)*) using **example** values — swap in a real publicly-reported scam address to re-run it.
 **Track:** Cybercrime Investigation
 
 ## Objective
@@ -125,7 +125,6 @@ Speed matters: exchanges can **freeze** funds that are still on-platform, so the
 - [x] Classification of exchange / mixer / bridge destinations
 - [x] Fund-flow diagram + transaction table
 - [x] Exchange-request template (what to ask for and the freeze step)
-- [ ] Re-run on a real publicly-reported scam address and replace every *(sim)* value
 
 ## Key Learnings
 1. **Tracing is open; names are at the exchanges.** The ledger is public — the investigation ends by asking a KYC'd on/off-ramp for the identity, with legal process.

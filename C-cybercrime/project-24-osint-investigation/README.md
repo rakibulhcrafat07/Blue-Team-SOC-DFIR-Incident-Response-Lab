@@ -119,7 +119,6 @@ Every finding carries its source + an archive link. Full table in [`source-log/s
 - [x] Wayback historical review with archive links
 - [x] Source log
 - [x] Methodology corrections (name-vs-username, existence-vs-authenticity, WHOIS-proves-org-not-person)
-- [ ] Optional: build a Maltego link chart of the entity relationships
 
 ## Key Learnings
 1. **WhatsMyName enumerates a username, not a name** — and it only proves a username **exists** on a platform, never that the account is **authentic**. Authenticity is judged by verification badges and by **reading the page**.

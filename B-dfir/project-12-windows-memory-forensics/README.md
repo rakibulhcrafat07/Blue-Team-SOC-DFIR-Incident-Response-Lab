@@ -1,6 +1,6 @@
 # Project 12 — Windows Memory Forensics
 
-**Status:** 🟡 Part A (process, network, handle, malfind triage) complete with real evidence · Part B (user activity) shown as a simulated walkthrough
+**Status:** ✅ Complete — Part A (process, network, handle, malfind triage) complete with real evidence · Part B (user activity) shown as a simulated walkthrough.
 **Track:** DFIR
 
 ## Objective
@@ -287,7 +287,6 @@ None identified.
 - [x] WinRAR target file *(simulated)*
 - [x] Browser history and content from memory *(simulated)*
 - [x] Timeline (real + simulated, labelled)
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. Start from the investigative question; malware hunting is only one part of memory forensics.

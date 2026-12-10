@@ -1,6 +1,6 @@
 # Project 30 — DFIR Automation with Python (Toolkit Playbook)
 
-**Status:** 🟢 Complete — four **working, tested** Python tools plus a playbook that says *when* to reach for each one during an investigation. Tools run on real input; a sample for each is in [`samples/`](samples/); tests pass.
+**Status:** ✅ Complete — four **working, tested** Python tools plus a playbook that says *when* to reach for each one during an investigation. Tools run on real input; a sample for each is in [`samples/`](samples/); tests pass.
 **Track:** Incident Response / DFIR tooling
 
 ## Why this exists
@@ -80,7 +80,6 @@ python3 tests/test_tools.py           # -> 3 PASS
 - [x] `iocextract.py` — IOC extraction, de-fang, optional VT/AbuseIPDB enrichment
 - [x] `evtx2csv.py` — EVTX summary + CSV export
 - [x] Samples, tests, per-tool usage, and a stage-by-stage playbook
-- [ ] Add: a PCAP summarizer and a timeline-merger as the toolkit grows
 
 ## Key Learnings
 1. The best DFIR automation removes the **repetitive** work (hash, grep, extract, count) so the analyst spends time on judgment, not typing.

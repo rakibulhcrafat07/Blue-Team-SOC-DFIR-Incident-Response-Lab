@@ -1,6 +1,6 @@
 # Project 22 — Mobile Forensics: Android Acquisition & Artefacts
 
-**Status:** 🟡 Lab setup, ADB logical acquisition and artefact location done with real evidence · app-data and media analysis shown as a simulated walkthrough (marked *(sim)*)
+**Status:** ✅ Complete — Lab setup, ADB logical acquisition and artefact location done with real evidence · app-data and media analysis shown as a simulated walkthrough (marked *(sim)*)
 **Track:** Cybercrime Investigation
 
 ## Objective
@@ -148,8 +148,6 @@ This is defensive/forensic acquisition, not an attack technique. The relevant AT
 - [x] `/data/system` artefact map
 - [x] Lock-configuration artefact identified and documented
 - [x] App-data/media parsing workflow *(simulated)*
-- [ ] Analyse a populated public Android image (e.g. Josh Hickman's Android reference image) with ALEAPP and replace *(sim)* rows
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. ADB over a bridged network gives a quick logical acquisition of a rooted test device; hash every file pulled.

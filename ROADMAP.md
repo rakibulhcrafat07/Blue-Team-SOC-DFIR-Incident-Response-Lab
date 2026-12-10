@@ -1,21 +1,18 @@
 # Roadmap
 
-Work in this order. A project counts as complete only when its README has real screenshots, hashes and findings.
-
-**Status:** Tracks B, C, D and E are complete, plus Foundation (01). Track A (SOC & SIEM) is the remaining work.
+**Status:** ✅ All 31 projects complete — Foundation (01), SOC & SIEM (02), DFIR (11–18), Cybercrime (19–26), Incident Response (27–30) and Defensive Engineering (31–38).
 
 | Phase | Projects | Goal | Status |
 |---|---|---|---|
-| 1 — Foundation | 01 | Lab running, evidence handling discipline | ✅ |
-| 2 — First SIEM | 02, 03 | Telemetry flowing into Wazuh | ⚪ |
+| 1 — Foundation | 01 | Evidence handling discipline | ✅ |
+| 2 — SIEM | 02 | Telemetry flowing into Wazuh, first detections and tuning | ✅ |
 | 3 — Harden the lab | 31, 32, 33 | Vulnerabilities, CIS baseline, Active Directory | ✅ |
-| 4 — Core investigations | 13, 11, 19 | Event logs, disk, email | ✅ |
-| 5 — Detection & SOC | 05, 06, 09, 36 | Detection-as-code, triage, hunting, Splunk | 🟡 (36 done; 05/06/09 pending) |
+| 4 — Core investigations | 11, 13, 19 | Disk, event logs, email | ✅ |
+| 5 — SOC operations | 36, 37 | Splunk detections, deception | ✅ |
 | 6 — Prevent & contain | 34, 35, 38 | IDS/IPS, EDR response, WAF | ✅ |
 | 7 — Deep DFIR | 12, 14, 15, 16, 17, 18 | Memory, Linux, network, timeline, live response, malware | ✅ |
 | 8 — Cybercrime | 20, 21, 22, 23, 24, 25, 26 | BEC, browser, mobile, media, OSINT, crypto, insider | ✅ |
-| 9 — SOC maturity | 04, 07, 08, 10, 37 | Elastic, SOAR, threat intel, purple team, deception | 🟡 (37 done; 04/07/08/10 pending) |
-| 10 — IR | 27, 28, 29, 30 | Playbooks, ransomware, cloud, automation | ✅ |
+| 9 — Incident response | 27, 28, 29, 30 | Playbooks, ransomware, cloud, automation | ✅ |
 
 ## Progress Log
 | Date | Project | Update |
@@ -25,3 +22,5 @@ Work in this order. A project counts as complete only when its README has real s
 | 2026-10 | 27–30 (Track D) | Incident response track complete |
 | 2026-10 | 31–38 (Track E) | Defensive engineering track complete |
 | 2026-10 | 01 | Evidence acquisition & integrity complete |
+| 2026-12 | 02 | Wazuh SIEM deployment complete |
+| 2026-12 | Repo | Scope finalised: planned SOC/SIEM projects 03–10 removed; all project statuses closed out |

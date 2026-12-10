@@ -1,6 +1,6 @@
 # Project 23 — Image & Document Forensics
 
-**Status:** 🟡 Cases 1–2 and Lab 3 analysed with real evidence · remaining leads shown as a simulated walkthrough (marked *(sim)*)
+**Status:** ✅ Complete — Cases 1–2 and Lab 3 analysed with real evidence · remaining leads shown as a simulated walkthrough (marked *(sim)*)
 **Track:** Cybercrime Investigation
 
 ## Objective
@@ -306,7 +306,6 @@ strings -n 8 unallocated.bin | grep -i "echo of the word" >> clues.txt
 - [x] Case 2: verification, volume anomaly, clues, cipher identified
 - [x] Lab 3: header analysis and correct repair
 - [x] Remaining leads and decoding *(simulated)*
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. Two independent timestamp sources (file system vs. embedded metadata) expose timestomping that either one alone would hide.

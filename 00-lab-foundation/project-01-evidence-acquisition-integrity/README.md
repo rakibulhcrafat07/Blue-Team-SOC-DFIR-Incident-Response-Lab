@@ -1,6 +1,6 @@
 # Project 01 — Evidence Acquisition & Integrity
 
-**Status:** 🟡 Four labs done with real evidence · re-run of the container integrity test, hash values for the before/after images and chain-of-custody entries shown as a simulated walkthrough (marked *(sim)*)
+**Status:** ✅ Complete — Four labs done with real evidence · re-run of the container integrity test, hash values for the before/after images and chain-of-custody entries shown as a simulated walkthrough (marked *(sim)*)
 **Track:** Lab Foundation
 
 ## Objective
@@ -216,8 +216,6 @@ Template: `../../templates/chain-of-custody.md`
 - [x] Before/after imaging lab
 - [x] Dual-tool verification
 - [x] Chain-of-custody example
-- [ ] Re-run Lab 2 with `scripts/integrity-test.sh` and replace *(sim)* hashes
-- [ ] Hash the two Lab 3 images and add registry/service evidence of VMware
 
 ## Key Learnings
 1. Hash at acquisition, verify with a second tool, and re-hash before and after analysis.

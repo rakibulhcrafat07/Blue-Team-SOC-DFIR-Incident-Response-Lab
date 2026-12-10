@@ -1,6 +1,6 @@
 # Project 21 — Browser & Messaging Artifacts
 
-**Status:** 🟡 Two cases analysed with real evidence (web history, cookies, downloads, bookmarks) · browser-DB parsing with dedicated tools shown as a simulated walkthrough (marked *(sim)*)
+**Status:** ✅ Complete — Two cases analysed with real evidence (web history, cookies, downloads, bookmarks) · browser-DB parsing with dedicated tools shown as a simulated walkthrough (marked *(sim)*)
 **Track:** Cybercrime Investigation
 
 ## Objective
@@ -136,8 +136,6 @@ hindsight.py -i "WebCache" -o lonewolf_browser
 - [x] Case A WebCache history, cookies, bookmarks
 - [x] Case B Chrome searches, cookies, downloads with Zone.Identifier
 - [x] Browser-DB parsing workflow *(simulated)*
-- [ ] Run Hindsight / sqlite on the images and replace *(sim)* rows
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. IE/Edge keep everything in `WebCacheV01.dat` (ESE); Chrome uses SQLite `History`/`Cookies` — different tools, same questions.

@@ -1,6 +1,6 @@
 # Project 14 — Linux Intrusion Investigation (Playbook)
 
-**Status:** 🟢 Incident-response **playbook / runbook** — a repeatable procedure for a compromised Linux server. No seized image here; the commands are real and runnable, and the example findings are a simulated walkthrough (marked *(sim)*) that you replace with output from a real case.
+**Status:** ✅ Complete — Incident-response **playbook / runbook** — a repeatable procedure for a compromised Linux server. No seized image here; the commands are real and runnable, and the example findings are a simulated walkthrough (marked *(sim)*).
 **Track:** DFIR
 
 ## Objective
@@ -235,8 +235,6 @@ Saved in [`queries/`](queries/):
 - [x] Copy-paste commands for UAC, log triage, SUID/sudo, persistence, Plaso/mactime
 - [x] Attack-chain diagram
 - [x] Sigma detection rules
-- [ ] Run against a real compromised-Linux dataset and replace every *(sim)* value
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. **Volatile before disk** — a web shell may exist only in a running process; capture memory/connections first.

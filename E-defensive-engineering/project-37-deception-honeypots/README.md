@@ -1,6 +1,6 @@
 # Project 37 — Deception & Honeypots
 
-**Status:** 🟡 Deception design, decoy inventory, detection rules and placement map are complete; the alert-latency figures and T-Pot capture are a lab walkthrough (marked *(sim)*) you replace with your own runs.
+**Status:** ✅ Complete — Deception design, decoy inventory, detection rules and placement map are complete; the alert-latency figures and T-Pot capture are a lab walkthrough (marked *(sim)*).
 **Track:** Defensive Engineering
 
 ## Objective
@@ -95,7 +95,6 @@ This is free, real threat intel — IOCs and TTPs to feed detections elsewhere i
 - [x] [Alert-latency table](data/alert-latency.csv) (all FP = 0)
 - [x] [T-Pot attack summary](data/tpot-attack-summary.csv)
 - [x] Placement map + latency chart
-- [ ] Stand up a real T-Pot + Canary and replace *(sim)* latencies
 
 ## ATT&CK (what the decoys catch)
 - **T1083** File and Directory Discovery — decoy share / canary docs

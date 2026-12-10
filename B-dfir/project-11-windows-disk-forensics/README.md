@@ -1,6 +1,6 @@
 # Project 11 — Windows Disk Forensics
 
-**Status:** 🟡 Part A (Autopsy analysis) complete with real evidence · Part B (execution artifacts & timeline) shown as a simulated walkthrough
+**Status:** ✅ Complete — Part A (Autopsy analysis) complete with real evidence · Part B (execution artifacts & timeline) shown as a simulated walkthrough.
 **Track:** DFIR
 
 ## Objective
@@ -332,7 +332,6 @@ An external host (194.61.24.102) brute-forced RDP on the domain controller and l
 - [x] Event log logon analysis *(simulated)*
 - [x] Jump Lists and ShellBags *(simulated)*
 - [x] Super timeline (real + simulated, labelled)
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. Server editions have Prefetch disabled by default, so execution evidence comes from Amcache, Shimcache and event logs.

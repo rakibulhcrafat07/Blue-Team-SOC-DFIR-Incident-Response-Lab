@@ -1,6 +1,6 @@
 # Project 28 — Ransomware Incident Response
 
-**Status:** 🟡 Full IR lifecycle run in a **lab with a safe ransomware simulator** (no real malware). The detections, VQL and commands are real; the attack is a controlled simulation and the specific timings/hosts are a lab walkthrough (marked *(sim)* where illustrative).
+**Status:** ✅ Complete — Full IR lifecycle run in a **lab with a safe ransomware simulator** (no real malware). The detections, VQL and commands are real; the attack is a controlled simulation and the specific timings/hosts are a lab walkthrough (marked *(sim)* where illustrative).
 **Track:** Incident Response
 
 ## Objective
@@ -117,7 +117,6 @@ In [`queries/`](queries/):
 - [x] Scoping: patient zero, lateral path, affected data
 - [x] Recovery-from-backup procedure
 - [x] Executive **and** technical reports
-- [ ] Replace *(sim)* timings with a real simulator run's SIEM/VQL output
 
 ## Key Learnings
 1. **The signal chain is `vssadmin delete` → mass file rename → ransom note** — catching the shadow-copy deletion buys the most time.

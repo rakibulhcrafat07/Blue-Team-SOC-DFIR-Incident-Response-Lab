@@ -1,6 +1,6 @@
 # Project 27 — Incident Response Plan & Playbooks
 
-**Status:** 🟢 Complete — a self-contained IR program: the plan (roles, severity, comms, escalation) + 5 operational playbooks with flowcharts + a tabletop exercise report. Built to **NIST SP 800-61**.
+**Status:** ✅ Complete — a self-contained IR program: the plan (roles, severity, comms, escalation) + 5 operational playbooks with flowcharts + a tabletop exercise report. Built to **NIST SP 800-61**.
 **Track:** Incident Response
 
 ## Objective
@@ -86,7 +86,6 @@ Full write-up: [`tabletop/tabletop-report.md`](tabletop/tabletop-report.md) — 
 - [x] 5 playbooks with flowcharts (phishing, ransomware, BEC, insider, compromised account)
 - [x] IR lifecycle diagram
 - [x] Tabletop exercise report with lessons learned
-- [ ] Review cycle: re-run the tabletop quarterly and version the plan
 
 ## Key Learnings
 1. **One Incident Commander** turns chaos into a response — every role feeds the IC, the IC decides.

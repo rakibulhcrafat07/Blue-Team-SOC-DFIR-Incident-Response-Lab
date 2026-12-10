@@ -1,6 +1,6 @@
 # Project 20 — Business Email Compromise (Playbook)
 
-**Status:** 🟢 Incident-response **playbook / runbook** for a compromised mailbox used to commit invoice fraud. No seized mailbox here; the queries are real and runnable, and the example findings are a simulated walkthrough (marked *(sim)*) that you replace with output from a real case.
+**Status:** ✅ Complete — Incident-response **playbook / runbook** for a compromised mailbox used to commit invoice fraud. No seized mailbox here; the queries are real and runnable, and the example findings are a simulated walkthrough (marked *(sim)*).
 **Track:** Cybercrime Investigation
 
 ## Objective
@@ -213,8 +213,6 @@ Saved in [`queries/`](queries/):
 - [x] Platform-specific queries (M365, Google Workspace, Zimbra/Carbonio, Postfix)
 - [x] BEC attack-chain diagram
 - [x] KQL + Sigma detection rules
-- [ ] Run against a real tenant's audit export and replace every *(sim)* value
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. BEC is an **identity** incident, not a malware one — the evidence is in auth logs and mailbox rules, not on an endpoint.

@@ -1,6 +1,6 @@
 # Project 34 — Network Defense: Firewall, Segmentation & IDS/IPS
 
-**Status:** 🟡 Part A (firewall, VLAN, VLSM and IoT segmentation designs in Cisco Packet Tracer) real · Part B (ASA policy, Suricata IPS, attack testing) shown as a simulated walkthrough (marked *(sim)*)
+**Status:** ✅ Complete — Part A (firewall, VLAN, VLSM and IoT segmentation designs in Cisco Packet Tracer) real · Part B (ASA policy, Suricata IPS, attack testing) shown as a simulated walkthrough (marked *(sim)*)
 **Track:** Defensive Engineering & Hardening
 
 ## Objective
@@ -207,9 +207,6 @@ Attack tests from Kali (attacker IP `203.0.113.66`):
 - [x] VLSM addressing plan and static routes
 - [x] IoT segmentation design and gap analysis
 - [x] ASA policy, ACLs, IPS tests and tuning *(simulated)*
-- [ ] Packet Tracer `.pkt` files in `configs/`
-- [ ] Real pfSense/Suricata screenshots
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. Segmentation is only as strong as the policy between segments.

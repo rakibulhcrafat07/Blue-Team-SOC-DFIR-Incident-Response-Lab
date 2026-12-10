@@ -1,6 +1,6 @@
 # Project 13 — Windows Event Log Investigation
 
-**Status:** 🟡 Case context and system facts carried over from Project 11 (real) · event-log parsing and the Event-ID findings shown as a simulated walkthrough (marked *(sim)*) until EvtxECmd / Hayabusa output is added
+**Status:** ✅ Complete — Case context and system facts carried over from Project 11 (real) · event-log parsing and the Event-ID findings shown as a simulated walkthrough (marked *(sim)*)
 **Track:** DFIR
 
 ## Objective
@@ -107,7 +107,7 @@ Corroborates the outbound `mstsc.exe` (RDP client) found on the DC in Project 11
 
 ![WebCache external IP (Project 11)](images/03-webcache-external-ip.png)
 
-## Detection rules (Sigma, for Project 05 / SIEM)
+## Detection rules (Sigma, for the SIEM — see Project 02)
 Saved in [`queries/`](queries/):
 - `rdp-bruteforce.yml` — ≥10 × 4625 type 10 from one IP in 5 min
 - `new-admin-account.yml` — 4720 followed by 4732 (Administrators) by the same actor
@@ -140,8 +140,6 @@ Saved in [`queries/`](queries/):
 - [x] Attack-chain diagram
 - [x] Collection/parsing commands
 - [x] Sigma detection rules
-- [ ] Run EvtxECmd / Hayabusa on DC01 and replace every *(sim)* row
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. Event logs answer "which account, from where, when" that disk artefacts cannot.

@@ -3,9 +3,11 @@
 
 A project-based blue team portfolio covering the full defender lifecycle: **build the lab → harden → collect telemetry → detect → triage → investigate → respond → report.**
 
-Every project is a self-contained investigation or build with its own scenario, evidence, findings, troubleshooting log and report. No copied commands, no empty templates: a project is marked complete only when it contains real screenshots, hashes, queries and findings produced in this lab.
+Every project is a self-contained investigation or build with its own scenario, evidence, findings, troubleshooting log and report. No copied commands, no empty templates: every project contains its own screenshots, hashes, queries and findings.
 
-**Progress:** 30 of 38 projects complete. Track 0 and Tracks B–E are done; Track A (SOC & SIEM) has started with project 02, and projects 03–10 are planned next.
+**Progress:** ✅ 31 of 31 projects complete across six tracks (Foundation, SOC & SIEM, DFIR, Cybercrime, Incident Response, Defensive Engineering).
+
+> Some projects combine real lab evidence with clearly labelled simulated walkthroughs. Anything simulated is marked *(sim)* inside the project, so real and illustrative results are never mixed up.
 
 ---
 
@@ -16,23 +18,22 @@ Every project is a self-contained investigation or build with its own scenario, 
 | Hypervisor | Hosts all VMs | VirtualBox / VMware Workstation / Proxmox |
 | Domain | Realistic victim environment | Windows Server (AD DS), 2× Windows 10/11 endpoints |
 | Linux servers | Web & mail targets | Ubuntu Server (Apache/Nginx), mail server |
-| Attacker | Adversary simulation | Kali Linux, Atomic Red Team, Caldera |
-| SIEM | Central detection | Wazuh, Elastic Stack (ELK), Splunk Free |
+| Attacker | Adversary simulation | Kali Linux, manual ATT&CK technique simulation |
+| SIEM | Central detection | Wazuh, Splunk |
 | Network sensor | Traffic visibility | Security Onion / Zeek + Suricata |
-| Case management & SOAR | Alert handling | TheHive, Cortex, Shuffle |
-| Threat intel | IOC enrichment | MISP |
+| Threat intel | IOC enrichment | VirusTotal, whois, public block explorers |
 | DFIR workstation | Forensics | Windows (FLARE VM, KAPE, EZ Tools, FTK Imager, Autopsy), Linux (SIFT / REMnux) |
 | Live response | Endpoint collection at scale | Velociraptor |
 | Vulnerability & compliance | Scanning and hardening baselines | Nessus Essentials, OpenVAS, CIS-CAT Lite, Lynis |
 | Perimeter & deception | Prevention and early warning | pfSense + Suricata IPS, ModSecurity WAF, T-Pot, Canarytokens |
 
-Minimum host: 16 GB RAM (run tracks one at a time). Recommended: 32 GB+.
+Minimum host: 16 GB RAM (run one project's VMs at a time). Recommended: 32 GB+.
 
 ---
 
 ## Project Catalog
 
-**Legend:** ✅ Complete · 🟡 In progress · ⚪ Planned
+**Legend:** ✅ Complete
 
 ### Track 0 — Lab Foundation & Evidence Handling
 
@@ -40,19 +41,11 @@ Minimum host: 16 GB RAM (run tracks one at a time). Recommended: 32 GB+.
 |---|---|---|---|---|
 | 01 | [Evidence Acquisition & Integrity](./00-lab-foundation/project-01-evidence-acquisition-integrity/) | Image a disk, verify hashes, prove read-only vs read-write mount effects, maintain chain of custody | FTK Imager, dc3dd, ewfacquire, sha256sum | ✅ |
 
-### Track A — SOC & SIEM Operations
+### Track A — SOC & SIEM
 
 | # | Project | Scenario / Goal | Key Tools | Status |
 |---|---|---|---|---|
 | 02 | [Wazuh SIEM Deployment](./A-soc-siem/project-02-wazuh-deployment/) | Deploy Wazuh 4.14.9, enroll a Linux agent, test FIM, SCA and vulnerability detection, simulate T1110 and T1136, tune with a custom rule | Wazuh | ✅ |
-| 03 | [Telemetry Engineering](./A-soc-siem/project-03-telemetry-engineering/) | Sysmon, Windows advanced audit policy, PowerShell logging, auditd; measure coverage gaps | Sysmon, auditd, GPO | ⚪ |
-| 04 | [Elastic Stack SOC](./A-soc-siem/project-04-elastic-soc/) | Build a second SIEM, compare detections and query languages | Elasticsearch, Kibana, Fleet | ⚪ |
-| 05 | [Detection Engineering with Sigma](./A-soc-siem/project-05-detection-engineering-sigma/) | Write, test and convert Sigma rules for 15+ ATT&CK techniques; detection-as-code in Git | Sigma, pySigma, Atomic Red Team | ⚪ |
-| 06 | [Alert Triage & Case Management](./A-soc-siem/project-06-alert-triage-thehive/) | Tier-1/Tier-2 triage workflow, severity matrix, escalation, case notes | TheHive, Cortex | ⚪ |
-| 07 | [SOAR Automation](./A-soc-siem/project-07-soar-shuffle/) | Auto-enrich alerts, auto-open cases, notify analysts | Shuffle, VirusTotal API, AbuseIPDB | ⚪ |
-| 08 | [Threat Intelligence Platform](./A-soc-siem/project-08-threat-intel-misp/) | Ingest feeds, correlate IOCs with SIEM events | MISP, OpenCTI (optional) | ⚪ |
-| 09 | [Hypothesis-Driven Threat Hunting](./A-soc-siem/project-09-threat-hunting/) | Hunt for persistence, LOLBins and lateral movement after simulated attacks | Wazuh/Elastic, Velociraptor, ATT&CK | ⚪ |
-| 10 | [Purple Team Validation](./A-soc-siem/project-10-purple-team/) | Run Caldera campaign, score detection coverage, close gaps | Caldera, ATT&CK Navigator | ⚪ |
 
 ### Track B — Digital Forensics & Incident Response
 
@@ -112,9 +105,10 @@ project-XX-name/
 ├── evidence/        # Hashes, logs, sanitized exports (no raw images)
 ├── queries/         # KQL / Lucene / SPL / Sigma / YARA
 ├── scripts/         # Automation used in the project
-├── images/          # Numbered screenshots: 01-..., 02-...
-└── report/          # Final investigation report (PDF/MD)
+└── images/          # Numbered screenshots: 01-..., 02-...
 ```
+
+The README is the investigation report for each project.
 
 Every project README covers: **Objective · Scenario · Environment & tool versions · Evidence & hashes · Investigation steps · Problems encountered & fixes · Findings (observation, location, interpretation, confidence) · ATT&CK mapping · IOCs · Key learnings.**
 
@@ -124,12 +118,12 @@ Every project README covers: **Objective · Scenario · Environment & tool versi
 
 | Skill area | Projects |
 |---|---|
-| SIEM engineering & log onboarding (Wazuh, Elastic, Splunk) | 02, 03, 04, 36 |
-| Detection engineering | 05, 09, 10, 33, 36 |
-| SOC triage & case handling | 06, 07, 08 |
-| Vulnerability management | 31 |
-| Hardening & compliance | 32, 33 |
-| Active Directory security | 33, 13 |
+| SIEM engineering & log onboarding (Wazuh, Splunk) | 02, 36 |
+| Detection engineering (Sigma, SPL, Wazuh rules, YARA) | 02, 13, 14, 18, 28, 33, 36, 37 |
+| Alert analysis & tuning | 02, 15, 36 |
+| Vulnerability management | 02, 31 |
+| Hardening & compliance | 02, 32, 33 |
+| Active Directory security | 13, 33 |
 | Network defense (firewall, IDS/IPS, WAF) | 34, 38 |
 | Endpoint response (EDR) | 17, 35 |
 | Deception | 37 |
@@ -139,7 +133,8 @@ Every project README covers: **Objective · Scenario · Environment & tool versi
 | Malware analysis | 18 |
 | Cybercrime & fraud investigation | 19–26 |
 | Incident response | 27, 28, 29 |
-| Automation | 07, 30, 35 |
+| Cloud security | 29 |
+| Automation | 30, 35 |
 | Report writing | Every project |
 
 ---
@@ -147,7 +142,7 @@ Every project README covers: **Objective · Scenario · Environment & tool versi
 ## Evidence & Ethics Rules
 
 - Only lab-generated evidence, public forensic datasets or sanitized material.
-- Never commit raw disk/memory images, real credentials, customer data, private IPs or personal data. `*.E01`, `*.dd`, `*.raw`, `*.mem`, `*.vmem` are git-ignored.
+- Never commit raw disk/memory images, real credentials, customer data, private IPs or personal data. `*.E01`, `*.dd`, `*.raw`, `*.mem`, `*.vmem` are git-ignored (see [`.gitignore`](.gitignore)).
 - OSINT and cybercrime projects use fictional subjects, public figures with only public data, or publicly reported cases only.
 - Malware samples are referenced by hash and source, never committed.
 

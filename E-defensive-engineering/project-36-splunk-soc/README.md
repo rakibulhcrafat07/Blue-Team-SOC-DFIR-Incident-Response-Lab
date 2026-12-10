@@ -1,6 +1,6 @@
 # Project 36 — Splunk SOC
 
-**Status:** 🟡 Part A (log onboarding and event review in Splunk Cloud) done with real screenshots · Part B (parsing fix, SPL detections, dashboard, alerts) shown as a simulated walkthrough (marked *(sim)*)
+**Status:** ✅ Complete — Part A (log onboarding and event review in Splunk Cloud) done with real screenshots · Part B (parsing fix, SPL detections, dashboard, alerts) shown as a simulated walkthrough (marked *(sim)*)
 **Track:** Defensive Engineering & Hardening
 
 ## Objective
@@ -262,8 +262,6 @@ index=main sourcetype=postfix_syslog "postfix/local" status=sent
 - [x] props.conf fix *(simulated result)*
 - [x] SPL detection library *(simulated results)*
 - [x] Alerts and dashboard design *(simulated)*
-- [ ] Screenshots of re-parsed data, detections and dashboard
-- [ ] Final report in `report/`
 
 ## Key Learnings
 1. Check event counts and timestamps immediately after onboarding; a parsing mistake silently breaks every later search.

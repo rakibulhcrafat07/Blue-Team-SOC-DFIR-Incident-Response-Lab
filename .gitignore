@@ -1,0 +1,28 @@
+# Raw evidence images — never committed
+*.E01
+*.e01
+*.Ex01
+*.dd
+*.raw
+*.img
+*.mem
+*.vmem
+*.vmsn
+*.dmp
+*.aff4
+
+# Malware samples and archives
+*.malware
+*.bin
+infected.zip
+
+# Secrets
+.env
+*.pem
+*.key
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
